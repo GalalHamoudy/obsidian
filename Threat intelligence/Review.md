@@ -41,7 +41,7 @@ OSINT (Open Source Intelligence) is the process of gathering and analyzing publi
 ==sitemap.xml  = URL inclusion protocol== 
 ==robots.txt      = URL exclusion protocol==
 
-[Shodan](https://www.shodan.io/) is a search engine for internet-connected devices including web servers, databases, routers, printers, webcams, industrial control systems (ICS), and others.
+[Shodan](https://www.shodan.io/) is a search engine for internet-connected devices including web servers, databases, routers, printers, webcams, industrial control systems (ICS), and others.**
 
 [Wayback Machine](https://archive.org/) is an online service and a digital library of worldwide websites, it has more than 613 billion archived web pages.
 
