@@ -28,3 +28,9 @@ https://gralhix.com/
 https://www.ransomlook.io/groups
 https://breach.house/country/EG
 
+
+https://www.openstreetmap.org/
+https://overpass-turbo.eu/
+
+
+

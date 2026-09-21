@@ -75,7 +75,7 @@ If the operation was successful in meeting the actor's goal(s), the **process** 
 
 The Operation
 The operation has the intent to influence the target audience. This can be anything from a single message being spread by a single bot or fake account. It could be an automated army of bots spreading messages and replying to a target group to spread a narrative that attempts to change or influence the target audience. 
-In short, the operation is the playbook that is being used by an actor based upon their scope and goals.
+In short, **the operation is the playbook that is being used by an actor based upon their scope and goals**.
 
 the actor
 the actor must have access to certain resources to craft their message(s) for the target audience. In that regard, spreading disinformation and/or fake news follows a path similar to that of legitimate marketers and advertisers. They set a goal, gather resources to achieve the goal, and then target the intended audience with the message. The main difference is the **motivation**
@@ -481,7 +481,7 @@ Relational database systems include MySQL, Oracle, SQL Server, and SQLite.
 A lesser common data source for OSINT investigations
 
 timestamp
-For consistency, it is strongly recommended to use the ISO 8601 format so that there is no ambiguity as to the month and day position in the date, and the time zone information is included. Normalizing to Universal Coordinated Time (UTC) is a best practice for any type of logging,
+For consistency, it is strongly recommended to use the **ISO 8601** format so that there is no ambiguity as to the month and day position in the date, and the time zone information is included. Normalizing to Universal Coordinated Time (UTC) is a best practice for any type of logging,
 
 Create Cryptographic Hash
 Best practice is to use SHA-2, the Secure Hashing Algorithm 2. SHA-2 has an output length of 256 bits, but it can also generate longer outputs. SHA-2 is the successor to SHA-1, which has a fixed output length of 160 bits. 
@@ -736,7 +736,7 @@ There are also specialized websites for testing API calls such as https://reqbin
 
 
 Internet Storm Center and DShield
-The Internet Storm Center (ISC) is a long-running community service in support of information security. Sponsored by SANS, it features a must-read handler diary that covers current trends and topics in information security. However, attack trends and emerging threats may not be interesting to an OSINT analyst. There are other parts to the ISC that can play a role in OSINT investigations. DShield is a project that collects traffic from sensors around the world and then makes that data available for review and analysis. DShield is a distributed intrusion detection system, so it contains a rich set of network data.
+**The Internet Storm Center (ISC)** is a long-running community service in support of information security. Sponsored by SANS, it features a must-read handler diary that covers current trends and topics in information security. However, attack trends and emerging threats may not be interesting to an OSINT analyst. There are other parts to the ISC that can play a role in OSINT investigations. DShield is a project that collects traffic from sensors around the world and then makes that data available for review and analysis. DShield is a distributed intrusion detection system, so it contains a rich set of network data.
 
 
 DShield API

@@ -416,7 +416,10 @@ Motor vehicle investigations typically pivot from license plates or **Vehicle Id
 - **International Decoders:** [vindecoder.eu](https://vindecoder.eu/)
 - **Japanese Chassis Numbers:** [ts-export.com](https://ts-export.com/page.php?page=about_vin_decoders)
 - **Older/Pre-ISO Vehicles:** [vehicleidentificationnumber.com](https://vehicleidentificationnumber.com/vehicle_identification_numbers_vin_decoding.html)
-- **Commercial VIN Checkers:** `autocheck.com`, `Carfax.com`, `findbyvin.com`, `vehiclehistory.com`, `vincheck.info`, and `poctra.com` (US/EU).
+- **Commercial VIN Checkers:**  `findbyvin.com`, `vincheck.info`, and `poctra.com` (US/EU).
+
+
+https://poctra.com/ >> # Poctra is salvage car auction archive from US and EU markets.
 
 #### **License Plate Lookups & Databases**
 

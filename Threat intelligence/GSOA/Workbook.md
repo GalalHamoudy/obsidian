@@ -27,6 +27,11 @@ search about some emails in csv file
 To suppress that undesired output, use the --raw-output parameter for the jq command
 The -c parameter for jq specifies that output be presented in compact form
 
+What is the command to validate that the evidence files have not been altered during the analysis?
+`sha1sum -c SHA1SUMS.txt`
+
+
+`jq --raw-output '.data.emails[] | [.last_name, .first_name, .value] | @csv' illy.json`
 
 `jq -c '.data.emails[] | select(.first_name == "Adam") |.......`
 

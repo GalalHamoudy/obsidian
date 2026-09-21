@@ -119,27 +119,23 @@ If you are under time pressure and cannot do a full analysis, you can use these 
 
 Analysts often use a standardized system to rate both the **Source** and the **Content**.
 
-#### **Rating the Source (A-F)**
+#### valuation of the source (A-F)
+This scale describes how credible a source is:
+- **A**: Very trustworthy, as it has proven to be reliable in the past.
+- **B**: Normally trustworthy.
+- **C**: Occasionally reliable, but not always consistent.
+- **D**: Unreliable source.
+- **E**: Unknown source whose credibility cannot be assessed.
+- **F**: Proven false or misleading source.
 
-The source includes both the **platform** (like Twitter) and the **user**.
-- **A – Reliable:** No doubt about trustworthiness; has a history of complete reliability.
-- **B – Usually Reliable:** Minor doubts, but usually correct.
-- **C – Fairly Reliable:** Some doubt, but has provided valid info in the past.
-- **D – Not Usually Reliable:** Significant doubt, even if it was correct before.
-- **E – Unreliable:** History of invalid information.
-- **F – Cannot Be Judged:** No basis for evaluation.
-
-#### **Rating the Content (1-8)**
-
-The content is the actual message being spread.
-- **1 – Confirmed:** Logical and confirmed by other independent sources.
-- **2 – Probably True:** Logical and consistent with other info, but not confirmed.
-- **3 – Possibly True:** Reasonably logical and agrees with some other info.
-- **4 – Doubtfully True:** Possible but not logical; no other info exists.
-- **5 – Improbable:** Not logical and contradicted by other info.
-- **6 – Misinformation:** Unintentionally false.
-- **7 – Deception:** Deliberately false.
-- **8 – Cannot Be Judged:** No basis for evaluation.
+#### Evaluation of the information (1-6)
+This scale indicates how reliable a particular piece of information is:
+- **1**: Confirmed by independent sources.
+- **2**: Very probably correct.
+- **3**: Possibly correct.
+- **4**: Rather unlikely.
+- **5**: Doubtful.
+- **6**: Not assessable.
 
 ### **Case Study: Social Media Analysis**
 
